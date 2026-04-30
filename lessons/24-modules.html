@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Modules - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🚀 Advanced</h3>
+            <ul>
+                <li><a href="22-exceptions.html">Exception Handling</a></li>
+                <li><a href="23-file-handling.html">File Handling</a></li>
+                <li><a href="24-modules.html" class="active">Modules</a></li>
+                <li><a href="25-regular-expressions.html">Regex</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Modules</h1>
+            
+            <h2>Module Kyaa Hai?</h2>
+            <p>Module ek Python file hota hai jo functions, classes aur variables contain karta hai. Reusable code banane ke liye!</p>
+
+            <h2>Module Import Karna</h2>
+            <div class="code-example">
+                <pre><code>import math
+
+print(math.pi)        # 3.14159...
+print(math.sqrt(16))  # 4.0
+print(math.ceil(4.3)) # 5</code></pre>
+            </div>
+
+            <h2>From Import</h2>
+            <div class="code-example">
+                <pre><code>from math import sqrt, pi
+
+print(pi)          # 3.14159...
+print(sqrt(25))    # 5.0
+
+# Ya pura import
+from math import *
+print(cos(0))      # 1.0</code></pre>
+            </div>
+
+            <h2>Popular Built-in Modules</h2>
+            <div class="code-example">
+                <pre><code># DateTime
+import datetime
+now = datetime.datetime.now()
+print(now)
+
+# Random
+import random
+print(random.randint(1, 10))
+
+# JSON
+import json
+data = json.dumps({"name": "Ali", "age": 25})
+
+# OS
+import os
+print(os.getcwd())</code></pre>
+            </div>
+
+            <h2>Apna Module Banana</h2>
+            <p><strong>math_functions.py</strong>:</p>
+
+            <div class="code-example">
+                <pre><code>def add(a, b):
+    return a + b
+
+def multiply(a, b):
+    return a * b
+
+PI = 3.14159</code></pre>
+            </div>
+
+            <p><strong>main.py</strong>:</p>
+
+            <div class="code-example">
+                <pre><code>import math_functions
+
+result = math_functions.add(5, 3)
+print(result)  # 8
+
+from math_functions import PI
+print(PI)  # 3.14159</code></pre>
+            </div>
+
+            <h2>Package</h2>
+            <p>Package multiple modules ke folder ko kehte hain:</p>
+
+            <div class="code-example">
+                <pre><code>my_package/
+    __init__.py
+    module1.py
+    module2.py
+
+# Import karna
+from my_package import module1
+from my_package.module1 import function_name</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Apna ek module banao string operations ke liye aur use karo main file mein!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="23-file-handling.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="25-regular-expressions.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Objects - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🏗️ Object-Oriented</h3>
+            <ul>
+                <li><a href="18-classes.html">Classes</a></li>
+                <li><a href="19-objects.html" class="active">Objects</a></li>
+                <li><a href="20-inheritance.html">Inheritance</a></li>
+                <li><a href="21-polymorphism.html">Polymorphism</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Objects</h1>
+            
+            <h2>Object Kyaa Hai?</h2>
+            <p>Object ek instance hota hai class ka. Jaise class blueprint hai, object actual thing hai.</p>
+
+            <h2>Object Create Karna</h2>
+            <div class="code-example">
+                <pre><code>class Phone:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+
+# Objects create karna
+phone1 = Phone("Samsung", "S21")
+phone2 = Phone("Apple", "iPhone 13")
+
+print(phone1.brand)  # Samsung
+print(phone2.brand)  # Apple</code></pre>
+            </div>
+
+            <h2>Object Attributes</h2>
+            <div class="code-example">
+                <pre><code>class Book:
+    def __init__(self, title, author):
+        self.title = title
+        self.author = author
+
+book = Book("Python 101", "John")
+
+# Attributes access karna
+print(book.title)
+print(book.author)
+
+# Attributes modify karna
+book.title = "Python Advanced"
+print(book.title)  # Python Advanced</code></pre>
+            </div>
+
+            <h2>Object Methods</h2>
+            <div class="code-example">
+                <pre><code>class Account:
+    def __init__(self, name, balance):
+        self.name = name
+        self.balance = balance
+    
+    def deposit(self, amount):
+        self.balance += amount
+        print(f"Deposited {amount}")
+    
+    def withdraw(self, amount):
+        if self.balance >= amount:
+            self.balance -= amount
+            print(f"Withdrawn {amount}")
+        else:
+            print("Insufficient balance!")
+
+account = Account("Ali", 1000)
+account.deposit(500)    # Deposited 500
+account.withdraw(200)   # Withdrawn 200</code></pre>
+            </div>
+
+            <h2>Type Checking</h2>
+            <div class="code-example">
+                <pre><code>class Student:
+    pass
+
+student = Student()
+
+print(type(student))  # <class '__main__.Student'>
+print(isinstance(student, Student))  # True</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek BankAccount class banao with deposit, withdraw aur balance check methods!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="18-classes.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="20-inheritance.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

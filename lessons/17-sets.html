@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Sets - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>📦 Data Structures</h3>
+            <ul>
+                <li><a href="14-lists.html">Lists</a></li>
+                <li><a href="15-tuples.html">Tuples</a></li>
+                <li><a href="16-dictionaries.html">Dictionaries</a></li>
+                <li><a href="17-sets.html" class="active">Sets</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Sets</h1>
+            
+            <h2>Set Kyaa Hai?</h2>
+            <p>Set mein unique values store hoti hain. Duplicates nahi hote. Set unordered hota hai.</p>
+
+            <h2>Set Banana</h2>
+            <div class="code-example">
+                <pre><code>numbers = {1, 2, 3, 4, 5}
+colors = {"red", "green", "blue"}
+empty = set()
+
+print(numbers)        # {1, 2, 3, 4, 5}
+print(type(numbers))  # <class 'set'></code></pre>
+            </div>
+
+            <h2>Set Methods</h2>
+            <div class="code-example">
+                <pre><code>fruits = {"apple", "banana", "orange"}
+
+# Add
+fruits.add("mango")
+
+# Remove
+fruits.remove("banana")  # Error agar nahi mila
+fruits.discard("grape")  # Koi error nahi
+
+# Length
+print(len(fruits))
+
+# Loop
+for fruit in fruits:
+    print(fruit)</code></pre>
+            </div>
+
+            <h2>Set Operations</h2>
+            <div class="code-example">
+                <pre><code>set1 = {1, 2, 3}
+set2 = {2, 3, 4}
+
+# Union (sab elements)
+print(set1 | set2)  # {1, 2, 3, 4}
+
+# Intersection (common)
+print(set1 & set2)  # {2, 3}
+
+# Difference
+print(set1 - set2)  # {1}</code></pre>
+            </div>
+
+            <h2>Duplicates Remove Karna</h2>
+            <div class="code-example">
+                <pre><code>numbers = [1, 2, 2, 3, 3, 3, 4, 5, 5]
+
+# Set se unique values
+unique = set(numbers)
+print(unique)  # {1, 2, 3, 4, 5}
+
+# Wapas list banao
+clean_list = list(unique)
+print(clean_list)  # [1, 2, 3, 4, 5]</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Do lists banao aur unme se common elements nikalo set use karke!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="16-dictionaries.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="18-classes.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

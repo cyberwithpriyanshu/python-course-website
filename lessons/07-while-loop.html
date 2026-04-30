@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python While Loop - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#courses">Courses</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🔀 Control Flow</h3>
+            <ul>
+                <li><a href="06-if-else.html">If/Else</a></li>
+                <li><a href="07-while-loop.html" class="active">While Loop</a></li>
+                <li><a href="08-for-loop.html">For Loop</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python While Loop</h1>
+            
+            <h2>While Loop Kyaa Hai?</h2>
+            <p>While loop ek condition tak barabir code repeat karta hai.</p>
+
+            <h2>Basic While Loop</h2>
+            <div class="code-example">
+                <pre><code>i = 1
+while i <= 5:
+    print(i)
+    i += 1
+
+# Output: 1 2 3 4 5</code></pre>
+            </div>
+
+            <h2>Counting Down</h2>
+            <div class="code-example">
+                <pre><code>i = 5
+while i > 0:
+    print(i)
+    i -= 1
+
+# Output: 5 4 3 2 1</code></pre>
+            </div>
+
+            <h2>Break Statement</h2>
+            <div class="code-example">
+                <pre><code>i = 1
+while i <= 10:
+    if i == 5:
+        break
+    print(i)
+    i += 1
+
+# Output: 1 2 3 4</code></pre>
+            </div>
+
+            <h2>Continue Statement</h2>
+            <div class="code-example">
+                <pre><code>i = 1
+while i <= 5:
+    if i == 3:
+        i += 1
+        continue
+    print(i)
+    i += 1
+
+# Output: 1 2 4 5</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>1 se 100 tak sum nikalo while loop use karke!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="06-if-else.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="08-for-loop.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course | <a href="https://github.com">GitHub</a></p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

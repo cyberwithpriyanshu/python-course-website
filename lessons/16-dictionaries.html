@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Dictionaries - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>📦 Data Structures</h3>
+            <ul>
+                <li><a href="14-lists.html">Lists</a></li>
+                <li><a href="15-tuples.html">Tuples</a></li>
+                <li><a href="16-dictionaries.html" class="active">Dictionaries</a></li>
+                <li><a href="17-sets.html">Sets</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Dictionaries</h1>
+            
+            <h2>Dictionary Kyaa Hai?</h2>
+            <p>Dictionary mein data key-value pairs mein store hota hai. Har key ka apna value hota hai.</p>
+
+            <h2>Dictionary Banana</h2>
+            <div class="code-example">
+                <pre><code>student = {
+    "name": "Ali",
+    "age": 25,
+    "city": "Karachi"
+}
+
+print(student["name"])  # Ali
+print(student["age"])   # 25</code></pre>
+            </div>
+
+            <h2>Dictionary Methods</h2>
+            <div class="code-example">
+                <pre><code>student = {"name": "Ali", "age": 25}
+
+# Keys aur values get karna
+print(student.keys())      # dict_keys(['name', 'age'])
+print(student.values())    # dict_values(['Ali', 25])
+print(student.items())     # dict_items([('name', 'Ali'), ('age', 25)])
+
+# Add karna
+student["city"] = "Karachi"
+
+# Remove karna
+del student["age"]  # Ya student.pop("age")
+
+# Get karna safely
+print(student.get("name"))  # Ali
+print(student.get("country", "Not found"))  # Not found</code></pre>
+            </div>
+
+            <h2>Loop Dictionary</h2>
+            <div class="code-example">
+                <pre><code>student = {"name": "Ali", "age": 25, "city": "Karachi"}
+
+# Keys loop
+for key in student:
+    print(key, student[key])
+
+# Items loop
+for key, value in student.items():
+    print(f"{key}: {value}")</code></pre>
+            </div>
+
+            <h2>Nested Dictionary</h2>
+            <div class="code-example">
+                <pre><code>students = {
+    "student1": {"name": "Ali", "age": 25},
+    "student2": {"name": "Fatima", "age": 22}
+}
+
+print(students["student1"]["name"])  # Ali</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek dictionary banao apni 5 books ke naam aur authors ke saath!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="15-tuples.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="17-sets.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

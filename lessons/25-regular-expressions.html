@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Regular Expressions - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🚀 Advanced</h3>
+            <ul>
+                <li><a href="22-exceptions.html">Exception Handling</a></li>
+                <li><a href="23-file-handling.html">File Handling</a></li>
+                <li><a href="24-modules.html">Modules</a></li>
+                <li><a href="25-regular-expressions.html" class="active">Regex</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Regular Expressions (Regex)</h1>
+            
+            <h2>Regex Kyaa Hai?</h2>
+            <p>Regular Expression ek pattern hota hai text mein search aur match karne ke liye.</p>
+
+            <h2>Basic Regex</h2>
+            <div class="code-example">
+                <pre><code>import re
+
+text = "Hello World"
+
+# Search karna
+if re.search("World", text):
+    print("Found!")
+
+# Match karna
+if re.match("Hello", text):
+    print("Matches at start!")
+
+# Find all
+matches = re.findall("o", text)
+print(matches)  # ['o', 'o']</code></pre>
+            </div>
+
+            <h2>Pattern Matching</h2>
+            <div class="code-example">
+                <pre><code">import re
+
+# Digits find karna
+text = "I have 3 cats and 2 dogs"
+numbers = re.findall(r"\d", text)
+print(numbers)  # ['3', '2']
+
+# Words find karna
+words = re.findall(r"\w+", text)
+print(words)  # ['I', 'have', '3', 'cats', 'and', '2', 'dogs']
+
+# Email check karna
+email = "test@example.com"
+if re.match(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}", email):
+    print("Valid email!")</code></pre>
+            </div>
+
+            <h2>Common Regex Patterns</h2>
+            <div class="code-example">
+                <pre><code>\d      # Any digit (0-9)
+\w      # Any word character (a-z, A-Z, 0-9, _)
+\s      # Any whitespace
+.       # Any character
+*       # 0 or more
++       # 1 or more
+?       # 0 or 1
+{n}     # Exactly n times
+^       # Start of string
+$       # End of string
+|       # OR</code></pre>
+            </div>
+
+            <h2>Replace Text</h2>
+            <div class="code-example">
+                <pre><code>import re
+
+text = "I love Python and Python loves me"
+
+# Replace
+new_text = re.sub("Python", "Java", text)
+print(new_text)  # I love Java and Java loves me
+
+# Replace first occurrence only
+new_text = re.sub("Python", "Java", text, count=1)
+print(new_text)  # I love Java and Python loves me</code></pre>
+            </div>
+
+            <h2>Split</h2>
+            <div class="code-example">
+                <pre><code>import re
+
+text = "apple,banana;orange:grape"
+
+# Split by special characters
+fruits = re.split(r"[,;:]", text)
+print(fruits)  # ['apple', 'banana', 'orange', 'grape']</code></pre>
+            </div>
+
+            <h2>Practical Examples</h2>
+            <div class="code-example">
+                <pre><code"># Phone number validate karna
+phone = "1234567890"
+if re.match(r"^\d{10}$", phone):
+    print("Valid phone!")
+
+# URL extract karna
+text = "Visit https://example.com for more"
+url = re.search(r"https?://[^\s]+", text)
+if url:
+    print(url.group())  # https://example.com</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Text diya - "My email is ali@example.com" - regex se email extract karo!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="24-modules.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="../index.html" class="btn-next">Home →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course | Completed! 🎉</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

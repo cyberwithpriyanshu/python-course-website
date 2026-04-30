@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Polymorphism - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🏗️ Object-Oriented</h3>
+            <ul>
+                <li><a href="18-classes.html">Classes</a></li>
+                <li><a href="19-objects.html">Objects</a></li>
+                <li><a href="20-inheritance.html">Inheritance</a></li>
+                <li><a href="21-polymorphism.html" class="active">Polymorphism</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Polymorphism</h1>
+            
+            <h2>Polymorphism Kyaa Hai?</h2>
+            <p>Polymorphism se different classes ka same method different tarah se kaam kar sakta hai. "Many forms" ke liye polymorphism kehte hain.</p>
+
+            <h2>Method Overriding</h2>
+            <div class="code-example">
+                <pre><code>class Shape:
+    def area(self):
+        pass
+
+class Circle(Shape):
+    def __init__(self, radius):
+        self.radius = radius
+    
+    def area(self):
+        return 3.14 * self.radius ** 2
+
+class Rectangle(Shape):
+    def __init__(self, length, width):
+        self.length = length
+        self.width = width
+    
+    def area(self):
+        return self.length * self.width
+
+shapes = [Circle(5), Rectangle(4, 6)]
+for shape in shapes:
+    print(shape.area())  # Different calculation for each!</code></pre>
+            </div>
+
+            <h2>Duck Typing</h2>
+            <p>"If it walks like a duck and quacks like a duck, it's a duck!"</p>
+
+            <div class="code-example">
+                <pre><code>class Dog:
+    def sound(self):
+        return "Woof"
+
+class Cat:
+    def sound(self):
+        return "Meow"
+
+def animal_sound(animal):
+    print(animal.sound())
+
+dog = Dog()
+cat = Cat()
+
+animal_sound(dog)   # Woof
+animal_sound(cat)   # Meow</code></pre>
+            </div>
+
+            <h2>Operator Overloading</h2>
+            <div class="code-example">
+                <pre><code>class Vector:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+    
+    def __add__(self, other):  # + operator
+        return Vector(self.x + other.x, self.y + other.y)
+    
+    def __str__(self):
+        return f"({self.x}, {self.y})"
+
+v1 = Vector(2, 3)
+v2 = Vector(4, 5)
+v3 = v1 + v2
+
+print(v3)  # (6, 8)</code></pre>
+            </div>
+
+            <h2>Common Magic Methods</h2>
+            <div class="code-example">
+                <pre><code>class Book:
+    def __init__(self, title):
+        self.title = title
+    
+    def __str__(self):           # print() ke liye
+        return f"Book: {self.title}"
+    
+    def __repr__(self):          # Representation
+        return f"Book('{self.title}')"
+    
+    def __len__(self):           # len() ke liye
+        return len(self.title)
+
+book = Book("Python 101")
+print(book)           # Book: Python 101
+print(len(book))      # 10</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek class banao jo + operator ko handle kare strings concatenate karne ke liye!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="20-inheritance.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="22-exceptions.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Return Values - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>⚙️ Functions</h3>
+            <ul>
+                <li><a href="10-functions.html">Functions Intro</a></li>
+                <li><a href="11-parameters.html">Parameters & Args</a></li>
+                <li><a href="12-return.html" class="active">Return Values</a></li>
+                <li><a href="13-scope.html">Variable Scope</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Return Values</h1>
+            
+            <h2>Return Statement</h2>
+            <p>Function se result wapas karne ke liye return use hota hai.</p>
+
+            <h2>Single Value Return</h2>
+            <div class="code-example">
+                <pre><code>def square(x):
+    return x * x
+
+result = square(5)
+print(result)  # 25</code></pre>
+            </div>
+
+            <h2>Multiple Values Return</h2>
+            <div class="code-example">
+                <pre><code>def get_name_age():
+    return "Ali", 25
+
+name, age = get_name_age()
+print(name)  # Ali
+print(age)   # 25</code></pre>
+            </div>
+
+            <h2>Return None</h2>
+            <div class="code-example">
+                <pre><code>def print_message(msg):
+    print(msg)
+    return  # Kuch return nahi
+
+result = print_message("Hello")
+print(result)  # None</code></pre>
+            </div>
+
+            <h2>Conditional Return</h2>
+            <div class="code-example">
+                <pre><code>def get_grade(score):
+    if score >= 90:
+        return "A"
+    elif score >= 80:
+        return "B"
+    elif score >= 70:
+        return "C"
+    else:
+        return "F"
+
+print(get_grade(85))  # B</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek function likho jo string ko reverse karke return kare!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="11-parameters.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="13-scope.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

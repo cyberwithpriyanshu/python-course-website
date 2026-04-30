@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Data Types - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🐍 Python Course</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#courses">Courses</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Lesson Container -->
+    <div class="lesson-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>📚 Basics</h3>
+            <ul>
+                <li><a href="01-intro.html">Python Intro</a></li>
+                <li><a href="02-syntax.html">Syntax</a></li>
+                <li><a href="03-variables.html">Variables</a></li>
+                <li><a href="04-datatypes.html" class="active">Data Types</a></li>
+                <li><a href="05-operators.html">Operators</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lesson-content">
+            <h1>Python Data Types</h1>
+            
+            <h2>Data Types Kyaa Hote Hain?</h2>
+            <p>Python mein variables mein different types ke data store hote hain. Har type ka apna kaam hota hai.</p>
+
+            <h2>Main Data Types</h2>
+
+            <h3>1. String (str)</h3>
+            <p>Text ke liye string use hote hain. Quotes mein likha jata hai:</p>
+            
+            <div class="code-example">
+                <pre><code>name = "Ali"
+city = 'Karachi'
+message = """Ye ek multi-line
+string hai"""
+
+print(name)      # Ali
+print(type(name))  # <class 'str'></code></pre>
+            </div>
+
+            <h3>2. Integer (int)</h3>
+            <p>Pure numbers ke liye integer use hote hain:</p>
+
+            <div class="code-example">
+                <pre><code>age = 25
+score = -100
+count = 0
+
+print(age)         # 25
+print(type(age))   # <class 'int'></code></pre>
+            </div>
+
+            <h3>3. Float</h3>
+            <p>Decimal numbers float kehte hain:</p>
+
+            <div class="code-example">
+                <pre><code>height = 5.9
+price = 99.99
+temperature = -10.5
+
+print(price)       # 99.99
+print(type(price)) # <class 'float'></code></pre>
+            </div>
+
+            <h3>4. Boolean (bool)</h3>
+            <p>True ya False - do values hoti hain boolean ki:</p>
+
+            <div class="code-example">
+                <pre><code>is_student = True
+is_adult = False
+
+print(is_student)      # True
+print(type(is_student)) # <class 'bool'></code></pre>
+            </div>
+
+            <h3>5. List</h3>
+            <p>Multiple values square brackets mein store karte hain:</p>
+
+            <div class="code-example">
+                <pre><code>fruits = ["apple", "banana", "orange"]
+numbers = [1, 2, 3, 4, 5]
+mixed = [1, "Ali", 3.14, True]
+
+print(fruits)      # ['apple', 'banana', 'orange']
+print(fruits[0])   # apple
+print(type(fruits)) # <class 'list'></code></pre>
+            </div>
+
+            <h3>6. Tuple</h3>
+            <p>List jaisa hai par parentheses mein aur unchangeable:</p>
+
+            <div class="code-example">
+                <pre><code>coordinates = (10, 20)
+colors = ("red", "green", "blue")
+
+print(coordinates[0])   # 10
+print(type(coordinates)) # <class 'tuple'></code></pre>
+            </div>
+
+            <h3>7. Dictionary (dict)</h3>
+            <p>Key-value pairs mein data store hote hain:</p>
+
+            <div class="code-example">
+                <pre><code>student = {
+    "name": "Ali",
+    "age": 25,
+    "city": "Karachi"
+}
+
+print(student["name"])  # Ali
+print(student["age"])   # 25
+print(type(student))    # <class 'dict'></code></pre>
+            </div>
+
+            <h3>8. Set</h3>
+            <p>Unique values curly braces mein:</p>
+
+            <div class="code-example">
+                <pre><code>numbers = {1, 2, 3, 4, 5}
+fruits = {"apple", "banana", "orange"}
+
+print(numbers)        # {1, 2, 3, 4, 5}
+print(type(numbers))  # <class 'set'></code></pre>
+            </div>
+
+            <h2>Type Conversion Chart</h2>
+            <div class="code-example">
+                <pre><code>x = 5
+str(x)        # "5"
+float(x)      # 5.0
+bool(x)       # True
+
+y = "10"
+int(y)        # 10
+float(y)      # 10.0
+
+z = 0
+bool(z)       # False (0 is False)
+
+w = 1
+bool(w)       # True (1 is True)</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek dictionary banao apni info ke liye (naam, age, city, etc.) aur sab values print karo. Phir list banao apne 5 favorite fruits ka.</p>
+            </div>
+
+            <!-- Navigation -->
+            <div class="lesson-nav">
+                <a href="03-variables.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="05-operators.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course | <a href="https://github.com">GitHub</a></p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Break/Continue - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🔀 Control Flow</h3>
+            <ul>
+                <li><a href="06-if-else.html">If/Else</a></li>
+                <li><a href="07-while-loop.html">While Loop</a></li>
+                <li><a href="08-for-loop.html">For Loop</a></li>
+                <li><a href="09-break-continue.html" class="active">Break/Continue</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Break and Continue Statements</h1>
+            
+            <h2>Break Statement</h2>
+            <p>Loop ko immediately exit karne ke liye break use hota hai.</p>
+            <div class="code-example">
+                <pre><code>for i in range(10):
+    if i == 5:
+        break
+    print(i)
+
+# Output: 0 1 2 3 4</code></pre>
+            </div>
+
+            <h2>Continue Statement</h2>
+            <p>Current iteration skip karke next iteration par chalta hai.</p>
+            <div class="code-example">
+                <pre><code>for i in range(5):
+    if i == 2:
+        continue
+    print(i)
+
+# Output: 0 1 3 4</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>1 se 100 tak numbers print karo, lekin 5 se multiple skip karo!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="08-for-loop.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="10-functions.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

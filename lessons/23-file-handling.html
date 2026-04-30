@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python File Handling - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🚀 Advanced</h3>
+            <ul>
+                <li><a href="22-exceptions.html">Exception Handling</a></li>
+                <li><a href="23-file-handling.html" class="active">File Handling</a></li>
+                <li><a href="24-modules.html">Modules</a></li>
+                <li><a href="25-regular-expressions.html">Regex</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python File Handling</h1>
+            
+            <h2>File Kaise Khole?</h2>
+            <p><code>open()</code> function use karke files khol sakte ho:</p>
+
+            <div class="code-example">
+                <pre><code>file = open("data.txt", "r")  # Read mode
+content = file.read()
+file.close()
+
+print(content)</code></pre>
+            </div>
+
+            <h2>File Modes</h2>
+            <div class="code-example">
+                <pre><code>"r"   # Read - file ko padhnے (default)
+"w"   # Write - file mein likhna (overwrite)
+"a"   # Append - file mein add karna
+"x"   # Create - naya file banana
+"b"   # Binary mode
+"t"   # Text mode (default)</code></pre>
+            </div>
+
+            <h2>File Read Karna</h2>
+            <div class="code-example">
+                <pre><code>file = open("data.txt", "r")
+
+# Pura file padhna
+content = file.read()
+
+# Line by line padhna
+line = file.readline()
+
+# Sab lines list mein
+lines = file.readlines()
+
+file.close()</code></pre>
+            </div>
+
+            <h2>File Write Karna</h2>
+            <div class="code-example">
+                <pre><code>file = open("data.txt", "w")
+
+file.write("Hello World\n")
+file.write("This is Python\n")
+
+file.close()
+
+# Read karke dekho
+with open("data.txt", "r") as file:
+    print(file.read())</code></pre>
+            </div>
+
+            <h2>With Statement (Best Practice)</h2>
+            <p>With statement automatically file close kar deta hai:</p>
+
+            <div class="code-example">
+                <pre><code>with open("data.txt", "r") as file:
+    content = file.read()
+    print(content)
+# File automatically close ho gaya</code></pre>
+            </div>
+
+            <h2>File Operations</h2>
+            <div class="code-example">
+                <pre><code">import os
+
+# File exist karo?
+if os.path.exists("data.txt"):
+    print("File exists")
+
+# File delete karna
+os.remove("data.txt")
+
+# Directory list karna
+files = os.listdir(".")</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek file banao, usme 10 lines likho, phir pado aur print karo!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="22-exceptions.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="24-modules.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Lists - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>📦 Data Structures</h3>
+            <ul>
+                <li><a href="14-lists.html" class="active">Lists</a></li>
+                <li><a href="15-tuples.html">Tuples</a></li>
+                <li><a href="16-dictionaries.html">Dictionaries</a></li>
+                <li><a href="17-sets.html">Sets</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Lists</h1>
+            
+            <h2>List Kyaa Hai?</h2>
+            <p>List mein multiple values store hoti hain, ordered order mein.</p>
+
+            <h2>List Banana</h2>
+            <div class="code-example">
+                <pre><code>fruits = ["apple", "banana", "orange"]
+numbers = [1, 2, 3, 4, 5]
+
+print(fruits)     # ['apple', 'banana', 'orange']
+print(numbers[0]) # 1</code></pre>
+            </div>
+
+            <h2>List Methods</h2>
+            <div class="code-example">
+                <pre><code>numbers = [1, 2, 3]
+
+numbers.append(4)      # [1, 2, 3, 4]
+numbers.extend([5, 6]) # [1, 2, 3, 4, 5, 6]
+numbers.insert(0, 0)   # [0, 1, 2, 3, 4, 5, 6]
+numbers.remove(3)      # 3 remove karo
+numbers.pop()          # Last element remove karo
+numbers.sort()         # Sort karo</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>5 favorite movies ka list banao aur unhe print karo!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="13-scope.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="15-tuples.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

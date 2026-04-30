@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Syntax - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🐍 Python Course</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#courses">Courses</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Lesson Container -->
+    <div class="lesson-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>📚 Basics</h3>
+            <ul>
+                <li><a href="01-intro.html">Python Intro</a></li>
+                <li><a href="02-syntax.html" class="active">Syntax</a></li>
+                <li><a href="03-variables.html">Variables</a></li>
+                <li><a href="04-datatypes.html">Data Types</a></li>
+                <li><a href="05-operators.html">Operators</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lesson-content">
+            <h1>Python Syntax</h1>
+            
+            <h2>Python Syntax Kyaa Hai?</h2>
+            <p>Syntax matlab ek language ke rules. Jaise English mein grammar hota hai, waisa Python mein bhi syntax hota hai. Agar syntax galat hai to code run nahi hoga.</p>
+
+            <h2>Indentation (Bahut Important!)</h2>
+            <p>Python mein indentation bahut important hai. Isse code structure define hota hai:</p>
+            
+            <div class="code-example">
+                <pre><code>if 5 > 2:
+  print("5 is greater than 2")</code></pre>
+            </div>
+
+            <p>Indentation ke bina error ayega:</p>
+
+            <div class="code-example">
+                <pre><code>if 5 > 2:
+print("5 is greater than 2")  # Error - IndentationError</code></pre>
+            </div>
+
+            <h2>Comments Likna</h2>
+            <p>Comments code mein notes likne ke liye use hote hain. Python ignore karta hai comments ko:</p>
+
+            <div class="code-example">
+                <pre><code># Ye ek line comment hai
+print("Hello")
+
+"""
+Ye ek multi-line comment hai
+Multiple lines ka comment bana sakte ho
+"""
+print("World")</code></pre>
+            </div>
+
+            <h2>Variables</h2>
+            <p>Variables mein data store hota hai:</p>
+
+            <div class="code-example">
+                <pre><code>name = "Ali"
+age = 25
+height = 5.9
+
+print(name)
+print(age)
+print(height)</code></pre>
+            </div>
+
+            <h2>Case Sensitivity</h2>
+            <p>Python case sensitive hai. Matlab <code>Name</code> aur <code>name</code> different hain:</p>
+
+            <div class="code-example">
+                <pre><code>name = "Ali"
+Name = "Ahmed"
+
+print(name)  # Output: Ali
+print(Name)  # Output: Ahmed</code></pre>
+            </div>
+
+            <h2>Multiple Variables</h2>
+            <p>Ek line mein multiple variables declare kar sakte ho:</p>
+
+            <div class="code-example">
+                <pre><code>x, y, z = 1, 2, 3
+print(x)  # 1
+print(y)  # 2
+print(z)  # 3
+
+# Ya same value assign karo
+a = b = c = 10
+print(a)  # 10
+print(b)  # 10
+print(c)  # 10</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Apne aap ek program likho jo 3 variables mein aapka naam, age, aur city store kare aur output print kare.</p>
+            </div>
+
+            <!-- Navigation -->
+            <div class="lesson-nav">
+                <a href="01-intro.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="03-variables.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course | <a href="https://github.com">GitHub</a></p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

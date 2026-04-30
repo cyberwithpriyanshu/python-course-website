@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Parameters & Arguments - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>⚙️ Functions</h3>
+            <ul>
+                <li><a href="10-functions.html">Functions Intro</a></li>
+                <li><a href="11-parameters.html" class="active">Parameters & Args</a></li>
+                <li><a href="12-return.html">Return Values</a></li>
+                <li><a href="13-scope.html">Variable Scope</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Parameters & Arguments</h1>
+            
+            <h2>Parameter vs Argument</h2>
+            <p><strong>Parameter</strong> = function definition mein, <strong>Argument</strong> = function call karte time</p>
+
+            <h2>Positional Arguments</h2>
+            <div class="code-example">
+                <pre><code>def add(a, b):
+    return a + b
+
+result = add(5, 3)  # 5 aur 3 arguments hain
+print(result)  # 8</code></pre>
+            </div>
+
+            <h2>Default Parameters</h2>
+            <div class="code-example">
+                <pre><code>def greet(name="Friend"):
+    print(f"Hello {name}!")
+
+greet()           # Hello Friend!
+greet("Ali")      # Hello Ali!</code></pre>
+            </div>
+
+            <h2>Keyword Arguments</h2>
+            <div class="code-example">
+                <pre><code>def intro(name, age, city):
+    print(f"{name}, {age} years old from {city}")
+
+intro(name="Ali", age=25, city="Karachi")
+intro(city="Lahore", name="Fatima", age=22)</code></pre>
+            </div>
+
+            <h2>*args (Variable Length)</h2>
+            <div class="code-example">
+                <pre><code>def sum_all(*numbers):
+    total = 0
+    for num in numbers:
+        total += num
+    return total
+
+print(sum_all(1, 2, 3))        # 6
+print(sum_all(1, 2, 3, 4, 5))  # 15</code></pre>
+            </div>
+
+            <h2>**kwargs (Keyword Arguments)</h2>
+            <div class="code-example">
+                <pre><code>def print_info(**info):
+    for key, value in info.items():
+        print(f"{key}: {value}")
+
+print_info(name="Ali", age=25, city="Karachi")</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek function likho jo kisi bhi number of arguments accept kare aur unka product return kare!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="10-functions.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="12-return.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

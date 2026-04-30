@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python For Loop - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#courses">Courses</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🔀 Control Flow</h3>
+            <ul>
+                <li><a href="06-if-else.html">If/Else</a></li>
+                <li><a href="07-while-loop.html">While Loop</a></li>
+                <li><a href="08-for-loop.html" class="active">For Loop</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python For Loop</h1>
+            
+            <h2>For Loop Kyaa Hai?</h2>
+            <p>For loop list, tuple, string, ya kisi bhi sequence pe iterate karta hai.</p>
+
+            <h2>Basic For Loop</h2>
+            <div class="code-example">
+                <pre><code>fruits = ["apple", "banana", "cherry"]
+
+for fruit in fruits:
+    print(fruit)
+
+# Output:
+# apple
+# banana
+# cherry</code></pre>
+            </div>
+
+            <h2>Range Function</h2>
+            <div class="code-example">
+                <pre><code>for i in range(5):
+    print(i)
+
+# Output: 0 1 2 3 4
+
+for i in range(1, 6):
+    print(i)
+
+# Output: 1 2 3 4 5
+
+for i in range(0, 10, 2):
+    print(i)
+
+# Output: 0 2 4 6 8</code></pre>
+            </div>
+
+            <h2>String Pe For Loop</h2>
+            <div class="code-example">
+                <pre><code>for char in "Python":
+    print(char)
+
+# Output:
+# P
+# y
+# t
+# h
+# o
+# n</code></pre>
+            </div>
+
+            <h2>Nested For Loop</h2>
+            <div class="code-example">
+                <pre><code>for i in range(1, 4):
+    for j in range(1, 4):
+        print(f"({i},{j})", end=" ")
+    print()
+
+# Output:
+# (1,1) (1,2) (1,3)
+# (2,1) (2,2) (2,3)
+# (3,1) (3,2) (3,3)</code></pre>
+            </div>
+
+            <h2>Break aur Continue</h2>
+            <div class="code-example">
+                <pre><code">for i in range(10):
+    if i == 5:
+        break
+    print(i)
+
+# Output: 0 1 2 3 4
+
+for i in range(10):
+    if i == 5:
+        continue
+    print(i)
+
+# Output: 0 1 2 3 4 6 7 8 9</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>1 se 10 tak multiplication table likho for loop use karke!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="07-while-loop.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="09-break-continue.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course | <a href="https://github.com">GitHub</a></p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

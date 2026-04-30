@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Classes - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🏗️ Object-Oriented</h3>
+            <ul>
+                <li><a href="18-classes.html" class="active">Classes</a></li>
+                <li><a href="19-objects.html">Objects</a></li>
+                <li><a href="20-inheritance.html">Inheritance</a></li>
+                <li><a href="21-polymorphism.html">Polymorphism</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Classes</h1>
+            
+            <h2>Class Kyaa Hai?</h2>
+            <p>Class ek blueprint hai object banane ke liye. Jaise car ka design hota hai, phir cars banate hain.</p>
+
+            <h2>Class Define Karna</h2>
+            <div class="code-example">
+                <pre><code>class Dog:
+    # Class attribute
+    species = "Canis familiaris"
+    
+    # Constructor
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    
+    # Method
+    def bark(self):
+        print(f"{self.name} is barking!")
+
+# Object create karna
+dog1 = Dog("Buddy", 3)
+dog1.bark()  # Output: Buddy is barking!</code></pre>
+            </div>
+
+            <h2>Constructor (__init__)</h2>
+            <p>Constructor object create hote time automatically call hota hai:</p>
+
+            <div class="code-example">
+                <pre><code>class Student:
+    def __init__(self, name, roll):
+        self.name = name
+        self.roll = roll
+        print(f"Student {name} created!")
+
+student1 = Student("Ali", 1)  # Constructor call</code></pre>
+            </div>
+
+            <h2>Methods</h2>
+            <div class="code-example">
+                <pre><code>class Calculator:
+    def __init__(self, a, b):
+        self.a = a
+        self.b = b
+    
+    def add(self):
+        return self.a + self.b
+    
+    def subtract(self):
+        return self.a - self.b
+
+calc = Calculator(10, 5)
+print(calc.add())       # 15
+print(calc.subtract())  # 5</code></pre>
+            </div>
+
+            <h2>Self Keyword</h2>
+            <p><code>self</code> current object ko represent karta hai:</p>
+
+            <div class="code-example">
+                <pre><code>class Person:
+    def __init__(self, name):
+        self.name = name  # self mein data store karna
+    
+    def greet(self):
+        print(f"Hello, I am {self.name}")</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek Car class banao with properties color, model aur methods drive(), honk()!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="17-sets.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="19-objects.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

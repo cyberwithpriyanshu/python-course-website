@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Exception Handling - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🚀 Advanced</h3>
+            <ul>
+                <li><a href="22-exceptions.html" class="active">Exception Handling</a></li>
+                <li><a href="23-file-handling.html">File Handling</a></li>
+                <li><a href="24-modules.html">Modules</a></li>
+                <li><a href="25-regular-expressions.html">Regex</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Exception Handling</h1>
+            
+            <h2>Exception Kyaa Hai?</h2>
+            <p>Exception ek error hota hai jo program execute karte time aata hai. Isko handle karna important hai.</p>
+
+            <h2>Try-Except</h2>
+            <div class="code-example">
+                <pre><code>try:
+    x = 10 / 0  # Error!
+except ZeroDivisionError:
+    print("Cannot divide by zero!")
+
+# Output: Cannot divide by zero!</code></pre>
+            </div>
+
+            <h2>Multiple Exceptions</h2>
+            <div class="code-example">
+                <pre><code>try:
+    num = int("abc")  # Error!
+except ValueError:
+    print("Invalid number!")
+except ZeroDivisionError:
+    print("Division by zero!")
+except Exception as e:
+    print(f"Error: {e}")</code></pre>
+            </div>
+
+            <h2>Finally Block</h2>
+            <p>Finally block hamesha execute hota hai, error ho ya na ho:</p>
+
+            <div class="code-example">
+                <pre><code>try:
+    file = open("data.txt", "r")
+    data = file.read()
+except FileNotFoundError:
+    print("File not found!")
+finally:
+    file.close()  # Hamesha close hoga</code></pre>
+            </div>
+
+            <h2>Raise Custom Exception</h2>
+            <div class="code-example">
+                <pre><code>def validate_age(age):
+    if age < 0:
+        raise ValueError("Age cannot be negative!")
+    return age
+
+try:
+    validate_age(-5)
+except ValueError as e:
+    print(f"Error: {e}")</code></pre>
+            </div>
+
+            <h2>Common Exceptions</h2>
+            <div class="code-example">
+                <pre><code>ValueError       # Wrong value type
+TypeError        # Wrong data type
+ZeroDivisionError # Division by zero
+FileNotFoundError # File not found
+IndexError       # Index out of range
+KeyError         # Dictionary key not found
+AttributeError   # Attribute doesn't exist</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>User input le aur error handling ke saath check karo valid number hai ya nahi!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="21-polymorphism.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="23-file-handling.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

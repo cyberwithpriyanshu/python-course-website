@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Tuples - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>📦 Data Structures</h3>
+            <ul>
+                <li><a href="14-lists.html">Lists</a></li>
+                <li><a href="15-tuples.html" class="active">Tuples</a></li>
+                <li><a href="16-dictionaries.html">Dictionaries</a></li>
+                <li><a href="17-sets.html">Sets</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Tuples</h1>
+            
+            <h2>Tuple Kyaa Hai?</h2>
+            <p>Tuple list jaisa hai lekin parentheses () mein likha jata hai aur unchangeable (immutable) hota hai.</p>
+
+            <h2>Tuple Banana</h2>
+            <div class="code-example">
+                <pre><code>coordinates = (10, 20)
+colors = ("red", "green", "blue")
+mixed = (1, "Ali", 3.14, True)
+
+print(coordinates)    # (10, 20)
+print(coordinates[0]) # 10</code></pre>
+            </div>
+
+            <h2>Tuple Properties</h2>
+            <div class="code-example">
+                <pre><code>my_tuple = (1, 2, 3, 2)
+
+print(len(my_tuple))        # 4
+print(my_tuple.count(2))    # 2
+print(my_tuple.index(3))    # 2
+
+# Change nahi kar sakte
+my_tuple[0] = 5  # Error!</code></pre>
+            </div>
+
+            <h2>Tuple Unpacking</h2>
+            <div class="code-example">
+                <pre><code>point = (5, 10)
+x, y = point
+
+print(x)  # 5
+print(y)  # 10
+
+# Multiple unpacking
+values = (1, 2, 3, 4, 5)
+a, b, *rest = values
+print(a)     # 1
+print(rest)  # [3, 4, 5]</code></pre>
+            </div>
+
+            <h2>List vs Tuple</h2>
+            <table style="width: 100%; border-collapse: collapse; margin: 1.5rem 0;">
+                <tr style="background: #f0f0f0;">
+                    <th style="border: 1px solid #ddd; padding: 0.8rem;">Feature</th>
+                    <th style="border: 1px solid #ddd; padding: 0.8rem;">List</th>
+                    <th style="border: 1px solid #ddd; padding: 0.8rem;">Tuple</th>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">Symbol</td>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">[ ]</td>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">( )</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">Mutable</td>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">Yes</td>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">No</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">Speed</td>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">Slow</td>
+                    <td style="border: 1px solid #ddd; padding: 0.8rem;">Fast</td>
+                </tr>
+            </table>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek tuple banao apne favourite 3 colors ka aur print karo!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="14-lists.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="16-dictionaries.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

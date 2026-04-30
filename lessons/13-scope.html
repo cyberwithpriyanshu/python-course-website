@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Variable Scope - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>⚙️ Functions</h3>
+            <ul>
+                <li><a href="10-functions.html">Functions Intro</a></li>
+                <li><a href="11-parameters.html">Parameters & Args</a></li>
+                <li><a href="12-return.html">Return Values</a></li>
+                <li><a href="13-scope.html" class="active">Variable Scope</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python Variable Scope</h1>
+            
+            <h2>Local Scope</h2>
+            <p>Function ke andar banaya gaya variable sirf us function mein accessible hota hai:</p>
+
+            <div class="code-example">
+                <pre><code>def greet():
+    name = "Ali"  # Local variable
+    print(name)
+
+greet()  # Ali
+print(name)  # Error! name defined nahi hai</code></pre>
+            </div>
+
+            <h2>Global Scope</h2>
+            <p>Function ke bahar banaya gaya variable sabhi jagah accessible hota hai:</p>
+
+            <div class="code-example">
+                <pre><code>name = "Ali"  # Global variable
+
+def greet():
+    print(name)  # Global variable access
+
+greet()  # Ali
+print(name)  # Ali</code></pre>
+            </div>
+
+            <h2>Global Keyword</h2>
+            <p>Function ke andar global variable modify karna:</p>
+
+            <div class="code-example">
+                <pre><code>count = 0  # Global
+
+def increment():
+    global count
+    count += 1
+
+increment()
+print(count)  # 1</code></pre>
+            </div>
+
+            <h2>Scope Precedence</h2>
+            <p>Local → Global → Built-in order mein variables search hote hain</p>
+
+            <div class="code-example">
+                <pre><code>x = "Global"
+
+def test():
+    x = "Local"  # Local x
+    print(x)
+
+test()          # Local
+print(x)        # Global</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Global counter banao jo 5 function calls ke baad print ho!</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="12-return.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="14-lists.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Variables - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🐍 Python Course</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#courses">Courses</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Lesson Container -->
+    <div class="lesson-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>📚 Basics</h3>
+            <ul>
+                <li><a href="01-intro.html">Python Intro</a></li>
+                <li><a href="02-syntax.html">Syntax</a></li>
+                <li><a href="03-variables.html" class="active">Variables</a></li>
+                <li><a href="04-datatypes.html">Data Types</a></li>
+                <li><a href="05-operators.html">Operators</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lesson-content">
+            <h1>Python Variables</h1>
+            
+            <h2>Variable Kya Hai?</h2>
+            <p>Variable ek container hai jisme data store hota hai. Jaise ek box mein cheezein rakhi jati hain, waisa hi variable mein values rakhi jati hain.</p>
+
+            <h2>Variable Banana</h2>
+            <p>Python mein variable banana bilkul simple hai:</p>
+            
+            <div class="code-example">
+                <pre><code>x = 5
+name = "Ali"
+price = 19.99</code></pre>
+            </div>
+
+            <p>Yahan:</p>
+            <ul style="margin-left: 20px;">
+                <li><code>x</code>, <code>name</code>, <code>price</code> - variable names hain</li>
+                <li><code>=</code> - assignment operator hai</li>
+                <li><code>5</code>, <code>"Ali"</code>, <code>19.99</code> - values hain</li>
+            </ul>
+
+            <h2>Variable Ka Naam Rakhne Ke Rules</h2>
+            <ul style="margin-left: 20px;">
+                <li>Variable ka naam <strong>letter</strong> ya <strong>underscore</strong> se shuru hona chahiye</li>
+                <li>Number se shuru nahi ho sakta</li>
+                <li>Sirf alphanumeric aur underscore use kar sakte ho</li>
+                <li>Case sensitive hota hai</li>
+                <li>Python ke keywords use nahi kar sakte (jaise <code>if</code>, <code>while</code>, etc.)</li>
+            </ul>
+
+            <h2>Valid aur Invalid Names</h2>
+            
+            <div class="code-example">
+                <pre><code># Valid names
+name = "Ali"
+_name = "Ahmed"
+name123 = "Hassan"
+Name = "Fatima"
+
+# Invalid names
+123name = "xyz"        # Number se start nahi ho sakta
+first-name = "Ali"     # Hyphen use nahi kar sakte
+my name = "Ali"        # Space nahi ho sakta</code></pre>
+            </div>
+
+            <h2>Variable Ka Type Check Karna</h2>
+            <p><code>type()</code> function se variable ka type pata laga sakte ho:</p>
+
+            <div class="code-example">
+                <pre><code>x = 5
+print(type(x))         # <class 'int'>
+
+name = "Ali"
+print(type(name))      # <class 'str'>
+
+price = 19.99
+print(type(price))     # <class 'float'></code></pre>
+            </div>
+
+            <h2>Variable Ka Value Change Karna</h2>
+            <p>Jab chahe variable ka value change kar sakte ho:</p>
+
+            <div class="code-example">
+                <pre><code>x = 5
+print(x)      # 5
+
+x = 10
+print(x)      # 10
+
+x = "Ali"
+print(x)      # Ali</code></pre>
+            </div>
+
+            <h2>Casting</h2>
+            <p>Ek data type ko doosre mein convert karna casting kehte hain:</p>
+
+            <div class="code-example">
+                <pre><code>x = 5              # int
+y = str(x)         # convert to string
+print(y)           # "5"
+
+a = "10"           # string
+b = int(a)         # convert to int
+print(b)           # 10
+
+c = 5.7            # float
+d = int(c)         # convert to int
+print(d)           # 5</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Apne aap different types ke 5 variables banao aur unka type print karo. Phir unhe casting se doosre types mein convert karo.</p>
+            </div>
+
+            <!-- Navigation -->
+            <div class="lesson-nav">
+                <a href="02-syntax.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="04-datatypes.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course | <a href="https://github.com">GitHub</a></p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

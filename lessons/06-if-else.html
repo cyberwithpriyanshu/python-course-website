@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python If/Else - Free Python Course</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🐍 Python Course</h1></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#courses">Courses</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="lesson-container">
+        <aside class="sidebar">
+            <h3>🔀 Control Flow</h3>
+            <ul>
+                <li><a href="06-if-else.html" class="active">If/Else</a></li>
+                <li><a href="07-while-loop.html">While Loop</a></li>
+                <li><a href="08-for-loop.html">For Loop</a></li>
+            </ul>
+        </aside>
+
+        <main class="lesson-content">
+            <h1>Python If/Else Statements</h1>
+            
+            <h2>Decision Making</h2>
+            <p>If/Else use karke different conditions pe different code run kar sakte ho.</p>
+
+            <h2>If Statement</h2>
+            <div class="code-example">
+                <pre><code>age = 20
+
+if age >= 18:
+    print("Aap adult ho")
+
+# Output: Aap adult ho</code></pre>
+            </div>
+
+            <h2>If/Else Statement</h2>
+            <div class="code-example">
+                <pre><code>age = 15
+
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")
+
+# Output: Minor</code></pre>
+            </div>
+
+            <h2>If/Elif/Else</h2>
+            <div class="code-example">
+                <pre><code>score = 75
+
+if score >= 90:
+    print("Grade: A")
+elif score >= 80:
+    print("Grade: B")
+elif score >= 70:
+    print("Grade: C")
+else:
+    print("Grade: F")
+
+# Output: Grade: C</code></pre>
+            </div>
+
+            <h2>Nested If</h2>
+            <div class="code-example">
+                <pre><code>age = 20
+has_license = True
+
+if age >= 18:
+    if has_license:
+        print("Aap gaadi cha sakte ho")
+    else:
+        print("License lo pehle")
+else:
+    print("Abhi umr kam hai")</code></pre>
+            </div>
+
+            <div class="try-it-box">
+                <h3>💡 Try It Out!</h3>
+                <p>Ek program likho jo 3 numbers leta hai aur unme se sabse bada number print kare.</p>
+            </div>
+
+            <div class="lesson-nav">
+                <a href="05-operators.html" class="btn-prev">← Pichla Lesson</a>
+                <a href="07-while-loop.html" class="btn-next">Agla Lesson →</a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Python Free Course | <a href="https://github.com">GitHub</a></p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>
